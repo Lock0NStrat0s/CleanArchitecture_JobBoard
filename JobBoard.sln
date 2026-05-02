@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobBoard.WebUI.Server", "Jo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobBoard.Infrastructure", "JobBoard.Infrastructure\JobBoard.Infrastructure.csproj", "{BAB68B5A-2779-4834-85FC-4546723EDF51}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobBoard.Application", "JobBoard.Application\JobBoard.Application.csproj", "{1DF7EE83-7C6C-432F-9C31-B70694D9CC52}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -14,6 +16,7 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{FE3FEEF2-E83A-483B-8202-2FA0694F3714} = {67DA3CB4-3AD8-4FBD-9C38-C14BCE506804}
 		{BAB68B5A-2779-4834-85FC-4546723EDF51} = {67DA3CB4-3AD8-4FBD-9C38-C14BCE506804}
+		{1DF7EE83-7C6C-432F-9C31-B70694D9CC52} = {67DA3CB4-3AD8-4FBD-9C38-C14BCE506804}
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{FE3FEEF2-E83A-483B-8202-2FA0694F3714}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -24,5 +27,9 @@ Global
 		{BAB68B5A-2779-4834-85FC-4546723EDF51}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BAB68B5A-2779-4834-85FC-4546723EDF51}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BAB68B5A-2779-4834-85FC-4546723EDF51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DF7EE83-7C6C-432F-9C31-B70694D9CC52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DF7EE83-7C6C-432F-9C31-B70694D9CC52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DF7EE83-7C6C-432F-9C31-B70694D9CC52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DF7EE83-7C6C-432F-9C31-B70694D9CC52}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
